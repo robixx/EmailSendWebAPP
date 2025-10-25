@@ -166,7 +166,7 @@ namespace EmailSendWebAPP.Utility
                         <tr><td>25</td><td>EMP025</td><td>Nusrat Jahan</td><td>09:00 AM</td><td>On Time</td></tr>
                       </table>
 
-                      <p style='margin-top: 20px;'>Thanks and Regards,<br/>HR<br/><b>Please contact hr@itcbd.com</b></p>
+                      <p style='margin-top: 20px;'>Thanks and Regards,<br/>HR<br/>If any Query please contact hr@itcbd.com</p>
                     </div>
 
                     <div class='footer'>
